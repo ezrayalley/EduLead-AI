@@ -13,7 +13,8 @@ Welcome to **EduLead AI**!
 
 ## 📸 Preview
 
-<img width="1488" height="869" alt="Screenshot 2026-08-26 051323" src="https://github.com/user-attachments/assets/8f027ac2-6d02-4d23-ba9c-4221afebc2c3" />
+<img width="1488" height="869" alt="Screenshot 2026-08-26 051323" src="https://github.com/user-attachments/assets/68c511f6-a46f-4c39-a66a-fcfee04deb60" />
+
 
 ---
 
