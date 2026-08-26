@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', "Segoe UI", Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(49, 87, 164, 0.10), transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(242, 177, 52, 0.14), transparent 45%),
+    linear-gradient(160deg, #F3F7FF 0%, #FBF8FF 100%);
+  background-color: #F3F7FF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* faint dotted grid texture, signals "data / intelligence" without noise */
+.app::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(32, 56, 100, 0.08) 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);
+  pointer-events: none;
+}
+
+.hero {
+  width: 100%;
+  max-width: 1050px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  animation: heroRise 0.6s ease both;
+}
+
+@keyframes heroRise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Logo with orbiting subject-icon chips (signature element) ---- */
+.logo {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 18px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #3157A4, #203864);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  box-shadow: 0 12px 28px rgba(49, 87, 164, 0.30);
+  position: relative;
+}
+
+.logo::before,
+.logo::after {
+  content: "";
+  position: absolute;
+  inset: -18px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(49, 87, 164, 0.25);
+  animation: orbitSpin 14s linear infinite;
+}
+
+.logo::after {
+  inset: -30px;
+  border-color: rgba(242, 177, 52, 0.30);
+  animation-duration: 20s;
+  animation-direction: reverse;
+}
+
+@keyframes orbitSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+h1 {
+  margin: 0;
+  font-size: 52px;
+  color: #203864;
+  font-weight: 800;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.tagline {
+  margin: 12px 0;
+  font-size: 20px;
+  color: #4A5B78;
+  font-weight: 600;
+}
+
+.intro {
+  max-width: 680px;
+  margin: 20px auto 45px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #65758b;
+}
+
+h2 {
+  color: #243b5a;
+  font-size: 25px;
+  margin-bottom: 25px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+.role-container {
+  display: flex;
+  gap: 26px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.role-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 36px 32px;
+  border-radius: 26px;
+  border: 1px solid #e1e8f2;
+  box-shadow: 0 4px 0 rgba(32, 56, 100, 0.04), 0 18px 40px rgba(50, 70, 100, 0.10);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+}
+
+/* corner glow tint per role, revealed on hover */
+.role-card::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.teacher::after { background: radial-gradient(circle, rgba(49, 87, 164, 0.18), transparent 70%); }
+.manager::after { background: radial-gradient(circle, rgba(40, 124, 103, 0.18), transparent 70%); }
+
+.role-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 0 rgba(32, 56, 100, 0.05), 0 24px 50px rgba(50, 70, 100, 0.16);
+}
+
+.role-card:hover::after { opacity: 1; }
+
+.icon {
+  font-size: 52px;
+  margin-bottom: 12px;
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.role-card:hover .icon {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+.role-card h3 {
+  font-size: 26px;
+  margin: 8px 0;
+  color: #243b5a;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+.role-card p {
+  color: #68798e;
+  line-height: 1.7;
+  min-height: 76px;
+  font-size: 15px;
+}
+
+.role-card button {
+  border: none;
+  padding: 15px 24px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  cursor: pointer;
+  margin-top: 12px;
+  color: white;
+  width: 100%;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.teacher button {
+  background: #3157a4;
+  box-shadow: 0 5px 0 #203864;
+}
+
+.manager button {
+  background: #287c67;
+  box-shadow: 0 5px 0 #1a5647;
+}
+
+.role-card button:hover {
+  filter: brightness(1.06);
+}
+
+.role-card button:active {
+  transform: translateY(3px);
+}
+
+.teacher button:active { box-shadow: 0 2px 0 #203864; }
+.manager button:active { box-shadow: 0 2px 0 #1a5647; }
+
+.footer {
+  margin-top: 44px;
+  color: #8795a8;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero, .logo::before, .logo::after { animation: none; }
+}
+
+@media (max-width: 750px) {
+
+  .role-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .tagline {
+    font-size: 17px;
+  }
+
+  .role-card {
+    max-width: 500px;
+  }
+}

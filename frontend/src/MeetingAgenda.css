@@ -1,0 +1,597 @@
+/* =========================================
+   MEETING AGENDA PAGE
+========================================= */
+
+.meeting-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding-bottom: 50px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.meeting-header {
+  background: white;
+  padding: 30px 60px;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.meeting-back-button {
+  border: none;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: 0.2s ease;
+}
+
+.meeting-back-button:hover {
+  background: #e2e8f0;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.meeting-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.meeting-icon {
+  width: 64px;
+  height: 64px;
+  background: #eef2ff;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.meeting-title h1 {
+  margin: 0 0 8px 0;
+  color: #172033;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.meeting-title p {
+  margin: 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   FORM CONTAINER
+========================================= */
+
+.meeting-form-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 25px;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.meeting-introduction {
+  background: white;
+  padding: 28px 32px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  border: 1px solid #e5e7eb;
+}
+
+.meeting-introduction h2 {
+  margin: 0 0 8px 0;
+  color: #172033;
+  font-size: 22px;
+}
+
+.meeting-introduction p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.meeting-form {
+  background: white;
+  border-radius: 14px;
+  padding: 35px;
+  border: 1px solid #e5e7eb;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dbe1ea;
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #1e293b;
+  background: white;
+  outline: none;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+
+/* =========================================
+   TEXTAREA
+========================================= */
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 90px;
+  line-height: 1.5;
+}
+
+
+/* =========================================
+   FOCUS
+========================================= */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+
+/* =========================================
+   PLACEHOLDER
+========================================= */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =========================================
+   FORM ACTIONS
+========================================= */
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+
+/* =========================================
+   GENERATE BUTTON
+========================================= */
+
+.generate-meeting-button {
+  border: none;
+  border-radius: 10px;
+  padding: 14px 25px;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.generate-meeting-button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.generate-meeting-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 800px) {
+
+  .meeting-header {
+    padding: 25px;
+  }
+
+  .meeting-title h1 {
+    font-size: 26px;
+  }
+
+  .meeting-form {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .form-group.full-width {
+    grid-column: auto;
+  }
+
+  .form-actions {
+    grid-column: auto;
+  }
+
+  .generate-meeting-button {
+    width: 100%;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+
+  .meeting-header {
+    padding: 20px;
+  }
+
+  .meeting-title {
+    align-items: flex-start;
+  }
+
+  .meeting-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 26px;
+  }
+
+  .meeting-title h1 {
+    font-size: 22px;
+  }
+
+  .meeting-title p {
+    font-size: 14px;
+  }
+
+  .meeting-form-container {
+    margin-top: 25px;
+    padding: 0 15px;
+  }
+
+  .meeting-introduction {
+    padding: 22px;
+  }
+
+  .meeting-form {
+    padding: 20px;
+  }
+}
+/* =========================================
+   GENERATED AGENDA RESULT
+========================================= */
+
+.agenda-result-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 25px;
+}
+
+.agenda-result-header {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.agenda-result-header h2 {
+  margin: 0 0 6px 0;
+  color: #172033;
+  font-size: 24px;
+}
+
+.agenda-result-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.new-agenda-button {
+  border: none;
+  border-radius: 9px;
+  padding: 12px 18px;
+  background: #eef2ff;
+  color: #4338ca;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.new-agenda-button:hover {
+  background: #e0e7ff;
+}
+
+
+/* =========================================
+   AGENDA DOCUMENT
+========================================= */
+
+.agenda-document {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  padding: 45px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+}
+
+
+/* =========================================
+   DOCUMENT HEADER
+========================================= */
+
+.agenda-document-header {
+  text-align: center;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 30px;
+}
+
+.agenda-document-header h1 {
+  margin: 0 0 8px 0;
+  color: #172033;
+  font-size: 30px;
+}
+
+.agenda-document-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* =========================================
+   MEETING DETAILS
+========================================= */
+
+.agenda-details {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.agenda-detail-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 14px;
+}
+
+.agenda-detail-card span {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.agenda-detail-card strong {
+  color: #1e293b;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.agenda-section {
+  margin-top: 32px;
+}
+
+.agenda-section h3 {
+  color: #172033;
+  font-size: 19px;
+  margin: 0 0 15px 0;
+}
+
+.agenda-section ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.agenda-section li {
+  color: #475569;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.agenda-section p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   AGENDA TABLE
+========================================= */
+
+.agenda-table-wrapper {
+  overflow-x: auto;
+}
+
+.agenda-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.agenda-table th {
+  background: #f1f5f9;
+  color: #334155;
+  text-align: left;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.agenda-table td {
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.agenda-table td:first-child {
+  width: 45px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.agenda-table td:last-child {
+  white-space: nowrap;
+  width: 100px;
+}
+
+
+/* =========================================
+   CLOSING
+========================================= */
+
+.agenda-closing {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #6366f1;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.agenda-document-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+
+/* =========================================
+   RESPONSIVE RESULT
+========================================= */
+
+@media (max-width: 900px) {
+
+  .agenda-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .agenda-result-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .new-agenda-button {
+    width: 100%;
+  }
+
+  .agenda-document {
+    padding: 30px 22px;
+  }
+}
+
+
+@media (max-width: 550px) {
+
+  .agenda-result-container {
+    padding: 0 15px;
+    margin-top: 25px;
+  }
+
+  .agenda-details {
+    grid-template-columns: 1fr;
+  }
+
+  .agenda-document {
+    padding: 22px 16px;
+  }
+
+  .agenda-document-header h1 {
+    font-size: 24px;
+  }
+
+  .agenda-result-header {
+    padding: 20px;
+  }
+}

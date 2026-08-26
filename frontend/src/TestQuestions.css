@@ -1,0 +1,467 @@
+.test-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding-bottom: 60px;
+}
+
+.test-header {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 35px 25px 20px;
+}
+
+.test-back-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.test-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.test-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #3157a4, #203864);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 6px 0 #1a2c4d;
+}
+
+.test-title h1 {
+  margin: 0 0 4px;
+  color: #172033;
+  font-size: 30px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+.test-title p {
+  margin: 0;
+  color: #64748b;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.test-form-container {
+  max-width: 1050px;
+  margin: 20px auto;
+  padding: 0 25px;
+}
+
+.test-introduction h2 {
+  color: #172033;
+  margin-bottom: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+.test-introduction p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.test-form {
+  background: white;
+  border: none;
+  border-radius: 22px;
+  padding: 35px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  box-shadow: 0 4px 0 rgba(23,32,51,0.04), 0 16px 32px rgba(23,32,51,0.08);
+}
+
+.test-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.test-form .full-width {
+  grid-column: 1 / -1;
+}
+
+.test-form label {
+  font-weight: 800;
+  color: #334155;
+  margin-bottom: 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.test-form input,
+.test-form select,
+.test-form textarea {
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color .15s;
+}
+
+.test-form input:focus,
+.test-form select:focus,
+.test-form textarea:focus {
+  border-color: #3157a4;
+}
+
+.form-actions {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+}
+
+.generate-test-button {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 16px;
+  background: #3157a4;
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #203864;
+  transition: transform .08s ease, box-shadow .08s ease;
+}
+
+.generate-test-button:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.generate-test-button:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #203864;
+}
+
+.generate-test-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   GENERATED TEST AREA
+========================================= */
+
+.generated-test-container {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 0 25px;
+}
+
+.test-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.secondary-test-button,
+.print-test-button {
+  border: 2px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 11px 18px;
+  background: white;
+  color: #334155;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+
+.secondary-test-button:hover {
+  background: #f8fafc;
+  border-color: #3157a4;
+}
+
+.print-test-button {
+  background: #3157a4;
+  color: white;
+  border-color: #3157a4;
+  box-shadow: 0 4px 0 #203864;
+}
+
+.print-test-button:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #203864;
+}
+
+
+/* =========================================
+   TEST PAPER — formal, print-ready document
+========================================= */
+
+.test-paper {
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 6px;
+  padding: 55px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.08);
+  color: #111827;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.test-paper-header {
+  text-align: center;
+  border-bottom: 3px double #111827;
+  padding-bottom: 25px;
+}
+
+.test-paper-header h1 {
+  font-size: 24px;
+  margin: 0 0 8px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.test-paper-header h2 {
+  font-size: 19px;
+  margin: 0 0 20px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.test-meta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  text-align: left;
+  margin-top: 15px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+}
+
+.student-information {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  margin-top: 25px;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+}
+
+.student-information div {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.student-information span {
+  flex: 1;
+  border-bottom: 1px solid #111827;
+  height: 20px;
+}
+
+.test-instructions {
+  margin: 25px 0;
+  padding: 15px 18px;
+  background: #f8fafc;
+  border-left: 4px solid #3157a4;
+  font-family: 'Inter', sans-serif;
+}
+
+.test-instructions h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #3157a4;
+}
+
+.test-instructions p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.test-section {
+  margin-top: 32px;
+}
+
+.section-heading {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 8px;
+}
+
+.section-heading h3 {
+  font-size: 17px;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.section-heading p {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+  font-family: 'Inter', sans-serif;
+  font-style: italic;
+}
+
+
+/* =========================================
+   QUESTIONS
+========================================= */
+
+.test-question {
+  margin-bottom: 28px;
+  page-break-inside: avoid;
+}
+
+.question-header {
+  display: flex;
+  gap: 10px;
+  line-height: 1.7;
+  font-size: 15.5px;
+}
+
+.question-header > span:nth-child(2) {
+  flex: 1;
+}
+
+.question-marks {
+  white-space: nowrap;
+  font-size: 13px;
+  color: #475569;
+  font-family: 'Inter', sans-serif;
+}
+
+.question-options {
+  margin: 12px 0 0 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+}
+
+.question-option {
+  display: flex;
+  gap: 8px;
+  line-height: 1.5;
+}
+
+.answer-space {
+  margin: 15px 0 0 30px;
+}
+
+.answer-line {
+  border-bottom: 1px solid #94a3b8;
+  height: 27px;
+}
+
+.answer-key {
+  margin-top: 12px;
+  padding: 12px 15px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  color: #166534;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+}
+
+.answer-key p {
+  margin: 7px 0 0;
+  line-height: 1.5;
+}
+
+.test-paper-footer {
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid #cbd5e1;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 11px;
+  font-family: 'Inter', sans-serif;
+}
+
+
+/* =========================================
+   PRINT
+========================================= */
+
+@media print {
+
+  body { background: white; }
+  .test-page { background: white; }
+
+  .test-header,
+  .test-controls {
+    display: none !important;
+  }
+
+  .generated-test-container {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .test-paper {
+    border: none;
+    box-shadow: none;
+    padding: 20px;
+  }
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .test-form {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .test-form .full-width {
+    grid-column: auto;
+  }
+
+  .test-paper {
+    padding: 25px;
+  }
+
+  .test-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .student-information {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .question-options {
+    grid-template-columns: 1fr;
+    margin-left: 15px;
+  }
+
+  .question-header {
+    flex-wrap: wrap;
+  }
+
+}
