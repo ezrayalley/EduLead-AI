@@ -37,11 +37,6 @@ Welcome to **EduLead AI**!
 * **Staff Duty Roster Generator** 👥
 
 ---
-🌐 Live Demo
-
-Paste the link here......
-
----
 
 ## 🤖 AI-Powered Education
 
